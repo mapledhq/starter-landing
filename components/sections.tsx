@@ -143,7 +143,7 @@ function Testimonial({ section }: { section: TestimonialComponent }) {
           {section.photo ? <img src={imageUrl(section.photo, 128)} alt="" /> : null}
           <span>
             <strong>{section.name}</strong>
-            {section.role ? <span className="muted"> · {section.role}</span> : null}
+            {section.role ? <span className="muted"> • {section.role}</span> : null}
           </span>
         </figcaption>
       </figure>

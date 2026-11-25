@@ -9,7 +9,7 @@ import "./globals.css";
 export async function generateMetadata(): Promise<Metadata> {
   const settings = await mapled.getSingle("site-settings");
   const name = settings?.data["site-name"] ?? "My site";
-  return { title: { default: name, template: `%s · ${name}` }, description: settings?.data.tagline ?? undefined };
+  return { title: { default: name, template: `%s | ${name}` }, description: settings?.data.tagline ?? undefined };
 }
 
 export default async function RootLayout({ children }: { children: ReactNode }) {
